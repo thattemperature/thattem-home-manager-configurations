@@ -11,7 +11,8 @@
     lib.mkIf config.thattem.home-manager.communication.enable {
 
       home.packages = with pkgs; [
-        qq
+        # Workaround: unavailable
+        # qq
       ];
     }
   );
