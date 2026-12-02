@@ -178,7 +178,7 @@ with lib.hm.gvariant;
             ]
             [
               (mkDictionaryEntry [
-                "clash-verge.desktop"
+                "ca.desrt.dconf-editor.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -187,7 +187,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "ca.desrt.dconf-editor.desktop"
+                "org.gnome.SystemMonitor.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -196,7 +196,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.SystemMonitor.desktop"
+                "org.gnome.DiskUtility.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -205,7 +205,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.DiskUtility.desktop"
+                "org.gnome.Extensions.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -214,7 +214,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.Extensions.desktop"
+                "org.gnome.Settings.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -223,7 +223,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.Settings.desktop"
+                "org.gnome.baobab.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -232,7 +232,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.baobab.desktop"
+                "org.gnome.tweaks.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -241,7 +241,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.tweaks.desktop"
+                "discord.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -250,7 +250,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "discord.desktop"
+                "element-desktop.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -259,7 +259,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "element-desktop.desktop"
+                "org.telegram.desktop.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -268,7 +268,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.telegram.desktop.desktop"
+                "qq.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -277,7 +277,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "qq.desktop"
+                "wechat.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -286,7 +286,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "wechat.desktop"
+                "org.gnome.Calendar.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -295,7 +295,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.Calendar.desktop"
+                "org.gnome.clocks.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -304,7 +304,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.clocks.desktop"
+                "org.gnome.Weather.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -313,7 +313,7 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.Weather.desktop"
+                "org.gnome.Contacts.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
@@ -322,20 +322,11 @@ with lib.hm.gvariant;
                 ])
               ])
               (mkDictionaryEntry [
-                "org.gnome.Contacts.desktop"
-                (mkVariant [
-                  (mkDictionaryEntry [
-                    "position"
-                    (mkVariant 16)
-                  ])
-                ])
-              ])
-              (mkDictionaryEntry [
                 "org.gnome.Maps.desktop"
                 (mkVariant [
                   (mkDictionaryEntry [
                     "position"
-                    (mkVariant 17)
+                    (mkVariant 16)
                   ])
                 ])
               ])

@@ -19,9 +19,7 @@ with lib.hm.gvariant;
             "emacs.desktop:2"
             "emacsclient.desktop:2"
 
-            ".clash-verge-wrapped-handler.desktop:3"
             "ca.desrt.dconf-editor.desktop:3"
-            "clash-verge.desktop:3"
             "gnome-system-monitor-kde.desktop:3"
             "org.gnome.DiskUtility.desktop:3"
             "org.gnome.Extensions.desktop:3"
